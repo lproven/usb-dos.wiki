@@ -1,4 +1,4 @@
-# How to resize the image for differently-sized media
+# Resizing the image for other sized media
 
 To write the the bootable DOS image onto a USB key, you need a key of that size or bigger. 
 
@@ -12,19 +12,19 @@ Once you have written it onto a USB key, if the key is bigger, you might want to
 
 DOS can't do this unaided. 
 
-However, there is a very common free Linux tool which can do it, called [[GParted](https://gparted.org/)](https://gparted.org/). It is included in almost all Linux distributions' installation media, or you can install it.
+However, there is a very common free Linux tool which can do it, called [GParted](https://gparted.org/). It is included in almost all Linux distributions' installation media, or you can install it.
 
-There's also a standalone live image which is a much smaller download, if you don't have a Linux distro lying around: [[Gparted Live](https://gparted.org/livecd.php)](https://gparted.org/livecd.php). 
+There's also a standalone live image which is a much smaller download, if you don't have a Linux distro lying around: [Gparted Live](https://gparted.org/livecd.php). 
 
-Download the Linux distribution of your choice; I like [[Ubuntu Unity](https://ubuntuunity.org/)](https://ubuntuunity.org/) and [[MX Linux](https://mxlinux.org/)](https://mxlinux.org/), for instance. 
+Download the Linux distribution of your choice; I like [Ubuntu Unity](https://ubuntuunity.org/) and [MX Linux](https://mxlinux.org/), for instance. 
 
-If you don't want something so big, just get Gparted Live, or the only slightly bigger [[System Rescue](https://www.system-rescue.org/)](https://www.system-rescue.org/), which is under 1GB in size.
+If you don't want something so big, just get Gparted Live, or the only slightly bigger [System Rescue](https://www.system-rescue.org/), which is under 1GB in size.
 
 Here's the easy way to use it.
 
 Get a _second_ USB key. 
 
-Download a copy of [[Ventoy](https://www.ventoy.net/en/index.html)](https://www.ventoy.net/en/index.html) and unzip it. _You don't need to install it._ On Windows and Linux you can just run the program once it is decompressed.
+Download a copy of [Ventoy](https://www.ventoy.net/en/index.html) and unzip it. _You don't need to install it._ On Windows and Linux you can just run the program once it is decompressed.
 
 Use Ventoy to format your second USB key.
 
