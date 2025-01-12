@@ -3,6 +3,7 @@
 Some documentation and instructions on how to use the bootable DOS images.
 
 * [[Resizing the DOS partition to fill a larger key]]
+* [[What is included and how it works]]
 
 Over time, I plan to add more instructions here to help you get started. 
 
