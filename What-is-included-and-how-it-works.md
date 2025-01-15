@@ -21,9 +21,7 @@ This is the PC DOS version of an app that originated on the Amstrad CPC, and was
 
 * **Symantec Grandview**
 
-[Grandview for DOS](https://welcometosherwood.wordpress.com/2009/10/10/grandview/).
-
-A late-era DOS outliner with mouse support and a CUA interface. Available thanks to [John Faughnan for preserving it](http://www.faughnan.com/more/).
+[Grandview for DOS](https://welcometosherwood.wordpress.com/2009/10/10/grandview/): a late-era DOS outliner with mouse support and a CUA interface. Available thanks to [John Faughnan for preserving it](http://www.faughnan.com/more/).
 
 * **PC-Outline**
 
@@ -33,11 +31,11 @@ The latter two are examples of [outliners](http://outliners.com/default.html) wh
 
 * **Adobe Acrobat**
 
-Acrobat Reader 1.0, the only DOS version as far as I know. Downloaded from the SvarDOS repository.
+Acrobat Reader 1.0, the only DOS version as far as I know. Downloaded from the SvarDOS repository. This is configured for 1024x768 in 256 colours.
 
 * **DOSLFN**
 
-Long file name support for MS DOS, from the SvarDOS repo, thanks to [DOSLFN](http://adoxa.altervista.org/doslfn/). Included because Mr Sawyer's download contains many PDF files in its documentation. FreeDOS [has some instructions](http://home.mnet-online.de/willybilly/fdhelp-internet/en/hhstndrd/util/doslfn.htm). Not installed by default; load with the `doslfn` command.
+Long file name support for MS DOS, from the SvarDOS repo, thanks to [DOSLFN](http://adoxa.altervista.org/doslfn/). Included because Mr Sawyer's download contains many PDF files in its documentation. FreeDOS [has some instructions](http://home.mnet-online.de/willybilly/fdhelp-internet/en/hhstndrd/util/doslfn.htm). *Not* installed by default; load with the `doslfn` command.
 
 # Where to find the apps
 
