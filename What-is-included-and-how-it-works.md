@@ -40,6 +40,10 @@ Protext and WordStar are installed in the root directory (in `C:\PROTEXT` and `C
  
 # Tools that are intentionally _not_ included
 
+It intentionally does not include tools to read or write NTFS or Linux disks, nor a network stack. 
+
+Other things intentionally left out…
+
 ## Newer apps.
 
 * **Word 6**
