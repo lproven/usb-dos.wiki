@@ -1,3 +1,9 @@
+The key is based on SvarDOS, a lightweight FOSS DOS-compatible OS that uses components from [the FreeDOS project](https://www.freedos.org/) and the kernel from DR-DOS. 
+
+This version of SvarDOS uses the kernel created by the former [DR DOS Enhancement Project](https://web.archive.org/web/20160706205139/http://www.drdosprojects.de/), in a slightly updated [build using a simpler toolchain](https://pushbx.org/ecm/web/#projects-edrdos) built by E C Masloch and [packaged by Bernd Böckmann](https://github.com/SvarDOS/edrdos).
+
+I have built a fairly minimal installation, with the JEMM memory manager, FreeDOS text editor, CD and mouse drivers, and some simple diagnostic tools.
+
 # Tools included
 
 * **Microsoft Word 5.5**
@@ -63,6 +69,12 @@ Again, if you can get written permission from Corel, I'd love to. Let me know.
 If it's in the [FreeDOS Repo](https://clasqm.github.io/freedos-repo/) I will be happy to include it. Other stuff from long-gone companies: maybe. Contact me.   
 
 ## Other omitted functionality
+
+* **More sophisticated memory management**
+
+I have tested QEMM386 and the now-FOSS [386Max](https://github.com/sudleyplace/386MAX). Sadly I find they fail to start correctly on bare metal on any 21st century computer I've tried.
+
+I have done little memory optimisation, because if I do that, it will result in the key failing to boot on most computers. If it starts but does not _complete_ booting, you can press and hold the `Shift` key during bootup, or press F5, and it will skip the two DOS config files. It should work but you will have no mouse and not much free memory. 
 
 * **Networking components**
 
