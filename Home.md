@@ -1,4 +1,4 @@
-# Welcome to the usb-dos wiki!
+# Welcome to the USB-DOS wiki!
 
 Some documentation and instructions on how to use the bootable DOS images.
 
