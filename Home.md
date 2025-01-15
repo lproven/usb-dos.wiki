@@ -2,6 +2,7 @@
 
 Some documentation and instructions on how to use the bootable DOS images.
 
+* [[How to boot from your new DOS USB key]]
 * [[Resizing the DOS partition to fill a larger key]]
 * [[What is included and how it works]]
 
