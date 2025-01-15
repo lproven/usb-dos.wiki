@@ -62,7 +62,7 @@ Again, if you can get written permission from Corel, I'd love to. Let me know.
 
 If it's in the [FreeDOS Repo](https://clasqm.github.io/freedos-repo/) I will be happy to include it. Other stuff from long-gone companies: maybe. Contact me.   
 
-## Other functionality
+## Other omitted functionality
 
 * **Networking components**
 
