@@ -80,15 +80,15 @@ That is perfectly doable, and I've had DOS on 21st century networks, _but_ DOS b
 
 This is booting from USB. To get files off, reboot the PC, remove the key, load your normal OS and put the key in. Copy the desired files on or off. _Much_ quicker and easier.
 
+* **NTFS or Linux partition support**
+
+Also possible. Here is why not: it also eats memory, could risk damaging your drive, won't work with encryption or NVMe or anything fancy like that. Just insert the key in the relevant machine and let your OS read it. It's FAT format; everything can read FAT.
+
 * **DOS USB drivers**
 
 Boot from a USB key and BIOS or UEFI-with-CSM firmware fakes a hard disk for DOS in a compatible way. No need. If you need another USB drive, try booting with both connected at once. If you need other USB peripherals, ensure they're connected before you turn on and the BIOS _might_ configure them for you. Depends on the make, model and firmware version.
 
 USB does not work well on DOS. If the firmware can't make your device work, e.g. a mouse, I strongly suggest getting a PS/2 device or something else 20th century style. If that means you need a different PC -- well, this will run on very old kit. It won't cost you much.
-
-* **NTFS or Linux partition support**
-
-Also possible. Why not: also eats memory, could risk damaging your drive, won't work with encryption or NVMe or anything fancy like that. Just insert the key in the relevant machine and let your OS read it. It's FAT format; everything can read FAT.
 
 * **Bluetooth or other modern driver support**
 
