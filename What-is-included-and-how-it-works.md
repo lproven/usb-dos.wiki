@@ -32,6 +32,11 @@ Acrobat Reader 1.0, the only DOS version as far as I know. Downloaded from the S
 * **DOSLFN**
 
 Long file name support for MS DOS, from the SvarDOS repo, thanks to [DOSLFN](http://adoxa.altervista.org/doslfn/). Included because Mr Sawyer's download contains many PDF files in its documentation. FreeDOS [has some instructions](http://home.mnet-online.de/willybilly/fdhelp-internet/en/hhstndrd/util/doslfn.htm). Not installed by default; load with the `doslfn` command.
+
+# Where to find the apps
+
+Protext and WordStar are installed in the root directory (in `C:\PROTEXT` and `C:\WS`). The other applications are in `C:\APPS`. There's a `C:\DOCS` directory for your files.
+
  
 # Tools that are intentionally _not_ included
 
