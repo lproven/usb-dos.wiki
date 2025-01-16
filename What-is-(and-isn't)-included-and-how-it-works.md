@@ -62,6 +62,10 @@ WordPerfect 6.2 runs great on SvarDOS and even in graphical WYSIWYG mode it's ve
 
 Again, if you can get written permission from Corel, I'd love to. Let me know.
 
+* XyWrite
+
+Some people say this was the best DOS-era wordprocessor. The snag is that as far as I can tell it was never shareware, and a descendant of the company is still around, selling a modernised Windows app, [Nota Bene](https://www.notabene.com/).
+
 * **Other apps?**
 
 If it's in the [FreeDOS Repo](https://clasqm.github.io/freedos-repo/) I will be happy to include it. Other stuff from long-gone companies: maybe. Contact me.   
