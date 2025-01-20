@@ -45,7 +45,7 @@ A [CF Card](https://en.wikipedia.org/wiki/CompactFlash) is basically an EIDE/PAT
 
 Write my image to a CF card, put the card in something like that, and you can use this on a pre-USB computer. This will take you back to early 1990s hardware.
 
-**Hint:** choose a _small_ CD card. If the PC is over 30 years old, keep to less than 512MB. If it is 25-30 years old, keep to under 8GB.
+**Hint:** It is important to choose a _small_ CF card. If the PC is over 30 years old, keep to less than 512MB. If it is 25-30 years old, keep to under 8GB.
 
 I could have made this an ISO file that you can boot in an optical drive such as a CD-ROM or DVD drive. I didn't for a simple and obvious reason: it should work, but you will have no way to save your work!
  
