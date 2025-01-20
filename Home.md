@@ -11,3 +11,5 @@ Some documentation and instructions on how to use the bootable DOS images.
 Over time, I plan to add more instructions here to help you get started. 
 
 Suggestions, contributions, and translations are very welcome! 
+
+I've also added some info about the [[Background, history, and context]] of the project.
