@@ -1,12 +1,13 @@
 # What medium to use
 
-My intention is a USB flash drive, also called a USB key or thumbdrive.
+The plan is that you use a USB flash drive, also called a "USB key" or "thumbdrive" or "pendrive".
 
-You can also use a USB hard disk or a USB SSD. It's a bit of a waste of space but you can use the drive for other storage as well.
+You can also use a fixed disk (a hard disk or an SSD) in a USB enclosure. It's a bit of a waste of space, but it should work, and you can still use the drive for other storage as well.
 
 If you have a computer with USB but it can't boot from it, there are ways around it; see the page titled [[How to boot from your new DOS USB key]]. 
 
-If you have a pre-USB machine, you could fit a CD card and use that. See at the bottom of the page.
+If you have a pre-USB machine, you could fit a CF card into a cheap off-the-shelf EIDE adaptor and use that. See at the bottom of this page.
+
 
 # Decompress the image
 
@@ -48,4 +49,15 @@ Write my image to a CF card, put the card in something like that, and you can u
 **Hint:** It is important to choose a _small_ CF card. If the PC is over 30 years old, keep to less than 512MB. If it is 25-30 years old, keep to under 8GB.
 
 I could have made this an ISO file that you can boot in an optical drive such as a CD-ROM or DVD drive. I didn't for a simple and obvious reason: it should work, but you will have no way to save your work!
- 
+
+## What _not_ to buy
+
+* CF to SATA adaptors
+
+These are also available, but if the PC is new enough to have USB it should also have SATA. (And vice versa: if it has SATA, it probably has USB. Then you can use the PLOP boot manager to boot from USB.)
+
+If the PC has SATA ports, then don't mess around with CF cards and adaptors: just buy a small used SATA SSD. I have done this to 3 or 4 of my old PCs now: used SATA SSDs in the 100GB size range are £10 or so. For DOS even the smallest of SSDs, in the 16-32GB size range, is plenty and those are £5 or less. They are so cheap because they are useless for modern OSes.
+
+* PATA SSDs
+
+SSDs started to appear in the late EIDE era. You can buy SSDs with a PATA (EIDE) interface. However they are expensive, and not worth the money today. A CF card of under 8GB will cost a small single-digit number of $/£/€ and the adaptor to connect it about the same.  
