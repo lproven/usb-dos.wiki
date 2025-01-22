@@ -8,16 +8,35 @@ If you have a computer with USB but it can't boot from it, there are ways around
 
 If you have a pre-USB machine, you could fit a CF card into a cheap off-the-shelf EIDE adaptor and use that. See at the bottom of this page.
 
+# The basic steps
+
+1. Download the compressed image.
+2. Decompress the image file.
+3. Write it to a USB key.
 
 # Decompress the image
 
-The disk image is Zip-compressed. Unzip it. You should end up with a file called _something.zip_ such as `svardos-fat16.img`.
+Download the compressed file you want. You should end up with a file called _something.zip_ such as `svardos-fat16.zip`.
+
+The file is Zip-compressed. Unzip it. You should end up with a file called something like `svardos-fat16.img`.
 
 No Zip program? Try [7Zip](https://7-zip.org/). It's free, fast, and works on Windows and Linux.
 
 If for some strange reason any Mac with an Intel chip can't just do it unaided, try [The Unarchiver](https://theunarchiver.com/) or [Stuffit Expander](https://stuffit.com/#downloads).
 
-# Linux or other Unix-like
+# Write the uncompressed file to a USB key
+
+## Windows
+
+[Rufus](https://rufus.ie/en/) is pretty good, although it can be slow.
+
+Download and run. You do not even need to install it before use.
+
+## Other GUI OS such as macOS (formerly Mac OS X)
+
+[Balena Etcher](https://etcher.balena.io/) is very big for this simple task, but it's pretty, easy, free, and it does the job. Versions are available for Windows, Linux, and macOS.
+ 
+## Linux or other Unix-like
 
 If you are using Linux or a Unix-like OS such as a BSD, you can simply use the `dd` command.
 
@@ -29,15 +48,6 @@ Then, write to USB with the `dd` command:
 dd if=svardos-fat16.img of=/dev/$YOUR_USB_DEVICE status=progress  
 ````
 
-# Windows
-
-[Rufus](https://rufus.ie/en/) is pretty good, although it can be slow.
-
-Download and run. You do not even need to install it before use.
-
-# Any GUI OS
-
-[Balena Etcher](https://etcher.balena.io/) is very big for this simple task, but it's pretty, easy, free, and it does the job. Versions are available for Windows, Linux, and macOS.
 
 
 # Other media
