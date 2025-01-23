@@ -6,7 +6,7 @@ It will be happy with less memory than Windows XP or even Windows 98.
 
 It only needs, and can only use, 1 CPU core.
 
-Power management is on, so it will run the processor slowly. Even a stuck cooling fan may be enough.
+Power management is on, so it will run the processor slowly when idle. Even a PC with a stuck cooling fan may be enough. DOS uses only about 0.01% of the computing power of a 21st century computer.
 
 A slow Pentium 1 computer is fast for DOS. A turn-of-the-century Pentium III will scream along. A slow Celeron, Atom, or "Pentium Dual Core" is plenty. A 1990s AMD Athlon is plenty.
 
