@@ -33,3 +33,7 @@ Even a computer from 2000 with 128MB of RAM will be plenty.
 It's designed to be written to a USB stick. The original v1.0 image will fit on a 256 MB key and uses well under a quarter of the space. The edition with WordStar etc. needs a 4 GB or bigger key.
 
 You can run it under emulation on a non-x86 computer such as Arm-based machines, e.g. Apple Silicon Macs or a Raspberry Pi. It should still be usable, but will need more power as the computer will be doing 30-40x more work. 
+
+# See also
+
+[[Known restrictions and limitations]].
